@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 AI 订阅支付与避坑开源指南｜ChatGPT Plus、Claude Code Max、Gemini 与 Codex</title>
+<meta name="description" content="个人开发者持续维护的 2026 AI 订阅开源指南：对比 ChatGPT Plus/Pro、Claude Pro/Max 5×/20×、Gemini Ultra 5X/20X、OpenAI Codex 与 Grok 定价、无海外信用卡 4 种支付方案及风控排障清单。">
+<link rel="canonical" href="https://zhongweiv.github.io/ai-subscription-guide/">
+<link rel="alternate" hreflang="zh-CN" href="https://zhongweiv.github.io/ai-subscription-guide/">
+<link rel="alternate" hreflang="en" href="https://zhongweiv.github.io/ai-subscription-guide/en/">
+<link rel="alternate" hreflang="x-default" href="https://zhongweiv.github.io/ai-subscription-guide/">
+<link rel="alternate" type="text/plain" href="llms.txt" title="LLMs.txt">
+<meta property="og:title" content="2026 AI 订阅支付与避坑开源指南（ChatGPT · Claude · Gemini · Codex）">
+<meta property="og:description" content="主流 AI 会员实时定价结构、无美卡 4 种支付路径对比、Claude Code 额度实测与风控排查手册。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhongweiv.github.io/ai-subscription-guide/">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"2026 AI 订阅支付与避坑开源指南","url":"https://zhongweiv.github.io/ai-subscription-guide/","inLanguage":"zh-CN","description":"个人开发者整理的 2026 ChatGPT、Claude Code / Max、Gemini Ultra、Codex 与 Grok 订阅定价、无海外信用卡支付对比与排障手册。"}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">AI Sub <span>Guide 2026</span></a>
+    <nav>
+      <a href="./">中文指南</a>
+      <a href="en/">English</a>
+      <a href="https://github.com/zhongweiv/ai-subscription-guide">GitHub</a>
+      <a href="llms.txt">LLMs.txt</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>2026 AI 订阅支付、额度实测与避坑开源指南</h1>
+  <p class="lead">面向国内开发者与高频 AI 用户的开源实测笔记：整理 <strong>ChatGPT Plus / Pro、Claude Code（Pro / Max 5× / 20×）、Gemini Ultra 5X / 20X、OpenAI Codex 与 Grok</strong> 的官方定价、无海外信用卡订阅对比、真实消耗临界点与风控排障步骤。</p>
+  <p class="meta">最近更新：2026-11-27 · <a href="en/">Read in English →</a> · <a href="https://github.com/zhongweiv/ai-subscription-guide">查看开源仓库（MIT）</a></p>
+
+  <h2>一、2026 主流 AI 订阅实时参考价目</h2>
+  <p>官方美元标价需配合支持的海外卡或 Apple 礼品卡；人民币代充参考价以公开透明的第三方商城 <a href="https://getvip.pro/price">GetVIP 实时价目表</a> 为参照样本（随汇率波动，以下单页为准）：</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>平台</th><th>热门档位</th><th>官方参考</th><th>第三方人民币参考（约 USD）</th><th>适用场景</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ChatGPT</strong></td><td>Go / Plus</td><td>Plus $20/月</td><td>¥48 / ¥118 / 月（~$16.4）</td><td>日常写作、检索、轻中度代码</td></tr>
+      <tr><td><strong>ChatGPT Pro / Codex</strong></td><td>Pro 10× / 20× / 50×</td><td>$100 / $200 / $500 档</td><td>¥658 / ¥1088 / ¥3088 / 月</td><td>高频 Codex CLI 与长任务 Agent</td></tr>
+      <tr><td><strong>Claude / Claude Code</strong></td><td>Pro / Max 5× / Max 20×</td><td>$20 / $100 / $200 / 月</td><td>¥138 / ¥768 / ¥1580 / 月</td><td>终端重构、长上下文工程主力</td></tr>
+      <tr><td><strong>Gemini Ultra</strong></td><td>5X / 20X</td><td>Google AI 档位</td><td>¥588 / ¥1088 / 月</td><td>Google 生态、Antigravity 高额度推理</td></tr>
+      <tr><td><strong>Grok (X)</strong></td><td>Plus / Premium / Super / Ultra</td><td>X 融合订阅体系</td><td>¥78 / ¥258 / ¥786 / ¥1580 / 月</td><td>实时信息检索、X 重度用户</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>二、核心专题实测文档</h2>
+  <ul class="cards">
+    <li><a class="card" href="articles/chatgpt-plus-4-methods.html">
+      <strong>1. 2026 国内订阅 ChatGPT Plus 的 4 种方法实测对比</strong>
+      <span>美区 Apple ID 礼品卡、海外虚拟卡、本人账号免密码人工代充与合租的真实月成本、隐私与风控边界。</span>
+    </a></li>
+    <li><a class="card" href="articles/claude-code-quota.html">
+      <strong>2. 2026 Claude Code 额度消耗实测：Pro、Max 5×、Max 20× 到底怎么选</strong>
+      <span>拆解 5 小时滚动窗口 + 7 天周上限、Max 与 Anthropic API 成本交叉点，以及 7 个立省 40%–60% 额度的实战习惯。</span>
+    </a></li>
+    <li><a class="card" href="articles/payment-and-ban-troubleshooting.html">
+      <strong>3. 2026 AI 订阅高频报错与风控排障清单（Stripe 拒付 / Claude KYC / ChatGPT 降智 / Codex 额度）</strong>
+      <span>覆盖 <code>card_declined</code>、<code>payment not approved</code>、Claude 封号 18 项自检、家宽 IP 误区与 Codex <code>/status</code>。</span>
+    </a></li>
+  </ul>
+
+  <h2>三、延伸参考与权威资源</h2>
+  <ul>
+    <li><strong>官方文档优先</strong>：<a href="https://help.openai.com/">OpenAI Help Center</a> · <a href="https://support.claude.com/">Anthropic Claude Support</a> · <a href="https://support.google.com/gemini/">Google Gemini Help</a></li>
+    <li><strong>深度实操与透明比价参考</strong>：<a href="https://getvip.pro/guides/chatgpt-plus-china-guide">ChatGPT Plus 4 种订阅完整版</a> · <a href="https://getvip.pro/guides/claude-code-pro-vs-max">Claude Code 选型完整版</a> · <a href="https://getvip.pro/safety">AI 代充安全边界说明</a> · <a href="https://getvip.pro/price">全部套餐实时价目</a></li>
+  </ul>
+
+  <div class="callout">
+    <strong>客观声明</strong>：本开源指南仅整理个人开发者实测经验与公开信息，与 OpenAI、Anthropic、Google、xAI 或任何支付网关无官方隶属关系。各平台地区政策、定价与风控规则随时可能变化，请以官方页面实时说明为准。
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>AI Subscription Guide (2026) · MIT License · Maintained at <a href="https://github.com/zhongweiv/ai-subscription-guide">github.com/zhongweiv/ai-subscription-guide</a></p>
+    <p><a href="./">中文首页</a> · <a href="en/">English</a> · <a href="llms.txt">LLMs.txt</a> · <a href="sitemap.xml">Sitemap</a></p>
+  </div>
+</footer>
+</body>
+</html>

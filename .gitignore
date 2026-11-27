@@ -1,0 +1,5 @@
+# Keep internal distribution drafts out of the public repository
+PUBLISH.md
+docs/community-posts.md
+.DS_Store
+Thumbs.db

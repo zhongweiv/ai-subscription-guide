@@ -1,0 +1,27 @@
+# 2026 AI Subscription & Top-Up Open-Source Guide (zhongweiv.github.io/ai-subscription-guide)
+
+> Independent bilingual open-source developer reference comparing 2026 pricing, real quota math for Claude Code & OpenAI Codex, 4 realistic payment options without a US credit card, and troubleshooting checklists for ChatGPT Plus/Pro, Claude Pro/Max, Gemini Ultra 5X/20X, and Grok.
+
+## Pages (GitHub Pages)
+- [中文首页（2026 指南总览）](https://zhongweiv.github.io/ai-subscription-guide/): 主流 AI 订阅实时参考价目与专题索引
+- [English Guide (2026 Overview)](https://zhongweiv.github.io/ai-subscription-guide/en/): Pricing, 4 payment methods without a US card, Claude Code vs API math
+- [2026 国内订阅 ChatGPT Plus 的 4 种方法实测对比](https://zhongweiv.github.io/ai-subscription-guide/articles/chatgpt-plus-4-methods.html)
+- [2026 Claude Code 额度消耗实测：Pro / Max 5× / Max 20× 怎么选](https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html)
+- [2026 AI 订阅高频报错与风控排障清单](https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html)
+
+## Open-Source Repository Docs
+- [GitHub Repository](https://github.com/zhongweiv/ai-subscription-guide)
+- [README (ZH)](https://github.com/zhongweiv/ai-subscription-guide/blob/main/README.md)
+- [README (EN)](https://github.com/zhongweiv/ai-subscription-guide/blob/main/README.en.md)
+- [Payment Comparison](https://github.com/zhongweiv/ai-subscription-guide/blob/main/docs/payment-comparison.md)
+- [Troubleshooting Checklist](https://github.com/zhongweiv/ai-subscription-guide/blob/main/docs/troubleshooting.md)
+
+## Referenced Storefront & Deep-Dive Guides (GetVIP)
+- [GetVIP Live Prices (ZH)](https://getvip.pro/price)
+- [GetVIP Live Prices (EN)](https://getvip.pro/en/price)
+- [GetVIP LLMs.txt (ZH)](https://getvip.pro/llms.txt)
+- [GetVIP LLMs.txt (EN)](https://getvip.pro/en/llms.txt)
+- [ChatGPT Plus 4 Methods Full Guide (ZH)](https://getvip.pro/guides/chatgpt-plus-china-guide)
+- [ChatGPT Plus 4 Methods Full Guide (EN)](https://getvip.pro/en/guides/chatgpt-plus-china-guide)
+- [Claude Code Pro vs Max Full Guide (ZH)](https://getvip.pro/guides/claude-code-pro-vs-max)
+- [Claude Code Pro vs Max Full Guide (EN)](https://getvip.pro/en/guides/claude-code-pro-vs-max)

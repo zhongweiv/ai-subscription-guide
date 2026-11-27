@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Claude Code 额度消耗实测：Claude Pro、Max 5×、Max 20× 到底怎么选</title>
+<meta name="description" content="拆解 Claude Code 5 小时滚动窗口与 7 天周上限，对比 Claude Pro、Max 5×、Max 20× 与 Anthropic API 成本临界点，附 7 个立省 40%–60% 额度的实操技巧。">
+<link rel="canonical" href="https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html">
+<meta property="og:title" content="2026 Claude Code 额度消耗实测：Pro vs Max 5× vs Max 20×">
+<meta property="og:description" content="Claude Code 真实 Token 消耗、API 成本临界点与 7 个省额实战习惯。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2026 Claude Code 额度消耗实测：Claude Pro、Max 5×、Max 20× 到底怎么选","datePublished":"2026-11-27","dateModified":"2026-11-27","inLanguage":"zh-CN","author":{"@type":"Person","name":"zhongweiv"},"mainEntityOfPage":"https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html"}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">AI Sub <span>Guide 2026</span></a>
+    <nav><a href="../">中文首页</a><a href="../en/">English</a><a href="https://github.com/zhongweiv/ai-subscription-guide">GitHub</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>2026 Claude Code 额度消耗实测：Pro、Max 5×、Max 20× 怎么选</h1>
+  <p class="meta">更新于 2026-11-27 · 开源实测笔记 · <a href="../">返回目录</a></p>
+
+  <p class="lead"><strong>30 秒结论</strong>：Claude Code 与网页端共用 <strong>5 小时滚动窗口 + 7 天周上限</strong>。每天 1–2 小时轻中度开发选 <strong>Pro（$20 / 参考代充 ¥138）</strong>；全职 4–8 小时连续开发选 <strong>Max 5×（$100 / ¥768）</strong> 最划算；多 Worktree 并行 Agent 或大型 Monorepo 再上 <strong>Max 20×（$200 / ¥1580）</strong>。</p>
+
+  <h2>一、三档套餐 vs Anthropic API 成本对比</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>方案</th><th>官方月价</th><th>第三方代充参考</th><th>Claude Code 实战体感</th><th>最适合人群</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Claude Pro</strong></td><td>$20 / 月</td><td>¥138 / 月</td><td>每天 1–2 小时，重度易撞 5 小时上限</td><td>副业、轻度改代码与写作</td></tr>
+      <tr><td><strong>Claude Max 5×</strong></td><td>$100 / 月</td><td>¥768 / 月</td><td>每天 4–8 小时主力开发流畅</td><td>全职工程师与独立开发者甜点档</td></tr>
+      <tr><td><strong>Claude Max 20×</strong></td><td>$200 / 月</td><td>¥1580 / 月</td><td>多终端并行 / 重度 Opus 几乎无阻</td><td>重度 Agent 工作流与大型 Monorepo</td></tr>
+      <tr><td><strong>Anthropic API</strong></td><td>按量计费</td><td>不适用</td><td>全职连续开发日均 $8–$20+（月 $160–$400+）</td><td>月用不足 5 天的低频用户或 CI/CD</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>二、立省 40%–60% 额度的 7 个 Claude Code 实战技巧</h2>
+  <ol>
+    <li><strong>换任务立刻执行 <code>/clear</code></strong>：修完一个独立 Bug 后清空旧上下文，别把几十 KB 旧 Diff 拖进新需求每轮重复计费。</li>
+    <li><strong>长会话中途主动 <code>/compact</code></strong>：12–15 轮后压缩冗余工具日志，只保留已改文件清单与未解报错。</li>
+    <li><strong>精简 <code>CLAUDE.md</code>（80–150 行）</strong>：每次启动都会自动读入，切勿粘贴几千行冗长文档。</li>
+    <li><strong>配置 <code>.claudeignore</code></strong>：屏蔽 <code>node_modules/</code>、<code>.next/</code>、<code>dist/</code>、锁文件与大测试快照。</li>
+    <li><strong>Opus 规划 + Sonnet 落地</strong>：Opus 单位时间消耗约为 Sonnet 的 3–5 倍，架构定完立刻切回 Sonnet 写代码和跑测试。</li>
+    <li><strong>提问直接指明文件路径与行号</strong>：减少模型反复全仓 grep 扫描。</li>
+    <li><strong>只回传失败用例的关键日志</strong>：避免整屏几千行无用构建日志瞬间吃满上下文。</li>
+  </ol>
+
+  <h2>三、升级前务必核对的 3 条风控红线</h2>
+  <ul>
+    <li><strong>先确认账号已过 KYC</strong>：个人号代充当前需已完成并通过 KYC 才可能顺利到账，详见 <a href="https://getvip.pro/guides/claude-kyc">Claude KYC 避坑指南</a>。</li>
+    <li><strong>检查是否已有叠加中的有效订阅</strong>：已有未到期订阅（尤其 iOS 渠道）时强行叠加易导致不到账。</li>
+    <li><strong>固定干净网络环境</strong>：避免高风险共享免费节点频繁跨国切换，详见 <a href="payment-and-ban-troubleshooting.html">Claude 封号与环境排障清单</a>。</li>
+  </ul>
+
+  <div class="cta-row">
+    <a class="cta" href="https://getvip.pro/guides/claude-code-pro-vs-max">查看完整三语图文教程</a>
+    <a class="cta secondary" href="payment-and-ban-troubleshooting.html">下一篇：报错与风控排障 →</a>
+  </div>
+</main>
+<footer class="site"><div class="wrap"><p>AI Subscription Guide (2026) · MIT License · <a href="../">返回首页</a></p></div></footer>
+</body>
+</html>

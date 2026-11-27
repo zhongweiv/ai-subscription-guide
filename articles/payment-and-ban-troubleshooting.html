@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 AI 订阅高频报错与风控排障清单｜Stripe 拒付、Claude 封号、ChatGPT 降智与 Codex 额度</title>
+<meta name="description" content="整理 2026 年开发者高频遇到的 ChatGPT card_declined / payment not approved 拒付、Claude KYC 与封号 18 项自检、ChatGPT 降智家宽 IP 排查以及 Codex CLI 额度耗尽处理步骤。">
+<link rel="canonical" href="https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html">
+<meta property="og:title" content="2026 AI 订阅高频报错与风控排障清单">
+<meta property="og:description" content="Stripe 拒付排查、Claude 封号/KYC 自检、ChatGPT 降智排查与 Codex CLI 额度速查。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2026 AI 订阅高频报错与风控排障清单","datePublished":"2026-11-27","dateModified":"2026-11-27","inLanguage":"zh-CN","author":{"@type":"Person","name":"zhongweiv"},"mainEntityOfPage":"https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html"}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">AI Sub <span>Guide 2026</span></a>
+    <nav><a href="../">中文首页</a><a href="../en/">English</a><a href="https://github.com/zhongweiv/ai-subscription-guide">GitHub</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>2026 AI 订阅高频报错与风控排障清单</h1>
+  <p class="meta">更新于 2026-11-27 · 开源排障手册 · <a href="../">返回目录</a></p>
+
+  <h2>一、ChatGPT Stripe 支付拒付（<code>card_declined</code> / <code>payment not approved</code>）</h2>
+  <ol>
+    <li><strong>立刻停止连续重试</strong>：短时间内反复提交支付会触发 Stripe 风险评分升级。</li>
+    <li><strong>核对卡段与账单地址</strong>：2026 年大量低信誉预付虚拟卡 BIN 已被 OpenAI 拦截；账单邮编、州名需与卡片发行地区一致。</li>
+    <li><strong>检查出口 IP 一致性</strong>：支付时避免使用万人共享机房节点或频繁切地区。</li>
+    <li>完整排查步骤见：<a href="https://getvip.pro/guides/chatgpt-payment-failed">ChatGPT 付款未获批准解决指南</a>。</li>
+  </ol>
+
+  <h2>二、Claude 封号与 KYC 认证触发排查</h2>
+  <ul>
+    <li><strong>固定单一干净出口</strong>：避免同一账号在美/日/欧/港节点间频繁跳跃，同时检查是否存在 DNS 或 WebRTC 真实 IP 泄漏。</li>
+    <li><strong>不要轻信“代过 KYC”黑产</strong>：他人身份过审存在极高二次复审与封号风险。</li>
+    <li><strong>先查清原因再申诉</strong>：详细 18 项自检清单与官方申诉通道见 <a href="https://getvip.pro/guides/claude-account-ban">Claude 封号原因与防封 18 问</a> 及 <a href="https://getvip.pro/guides/claude-kyc">Claude KYC 指南</a>。</li>
+  </ul>
+
+  <h2>三、ChatGPT 变慢 / 回答变笨（所谓“降智”）与家宽 IP</h2>
+  <ul>
+    <li>先按顺序排查：当前模型是否自动回落、账号额度是否触顶、长对话上下文是否过载、以及出口 IP 是否命中高风险 ASN。</li>
+    <li><strong>破除迷信</strong>：“家宽 / Residential IP”并不是防降智的绝对保证，先做对照测试再决定是否花高价换线路。</li>
+    <li>深度排查步骤见：<a href="https://getvip.pro/guides/chatgpt-degradation">ChatGPT 降智 6 步排查指南</a> · <a href="https://getvip.pro/guides/residential-ip">家宽 IP 标签拆解</a>。</li>
+  </ul>
+
+  <h2>四、OpenAI Codex CLI 额度耗尽排查</h2>
+  <ul>
+    <li>Codex 没有独立会员，直接共享 ChatGPT Plus / Pro 额度。</li>
+    <li>在 Codex CLI 中运行 <code>/status</code> 查看当前 5 小时滚动窗口剩余比例与重置倒计时；注意 Fast 模式消耗约为标准模式的 2.5 倍。</li>
+    <li>完整说明见：<a href="https://getvip.pro/guides/codex-quota">Codex 额度重置与升级指南</a>。</li>
+  </ul>
+
+  <div class="cta-row">
+    <a class="cta" href="https://getvip.pro/guides">查看 25 篇完整三语排障教程</a>
+    <a class="cta secondary" href="../">返回开源指南首页</a>
+  </div>
+</main>
+<footer class="site"><div class="wrap"><p>AI Subscription Guide (2026) · MIT License · <a href="../">返回首页</a></p></div></footer>
+</body>
+</html>
