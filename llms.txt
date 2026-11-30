@@ -5,6 +5,7 @@
 ## Pages (GitHub Pages)
 - [中文首页（2026 指南总览）](https://zhongweiv.github.io/ai-subscription-guide/): 主流 AI 订阅实时参考价目与专题索引
 - [English Guide (2026 Overview)](https://zhongweiv.github.io/ai-subscription-guide/en/): Pricing, 4 payment methods without a US card, Claude Code vs API math
+- [2026 国内怎么买 Gemini Ultra 5X / 20X？与 Google AI Pro 区别](https://zhongweiv.github.io/ai-subscription-guide/articles/gemini-ultra-guide.html)
 - [2026 国内订阅 ChatGPT Plus 的 4 种方法实测对比](https://zhongweiv.github.io/ai-subscription-guide/articles/chatgpt-plus-4-methods.html)
 - [2026 Claude Code 额度消耗实测：Pro / Max 5× / Max 20× 怎么选](https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html)
 - [2026 AI 订阅高频报错与风控排障清单](https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html)
@@ -17,6 +18,10 @@
 - [Troubleshooting Checklist](https://github.com/zhongweiv/ai-subscription-guide/blob/main/docs/troubleshooting.md)
 
 ## Referenced Storefront & Deep-Dive Guides (GetVIP)
+- [Free AI Cost Calculator (ZH)](https://getvip.pro/tools/ai-cost-calculator)
+- [Free AI Cost Calculator (EN)](https://getvip.pro/en/tools/ai-cost-calculator)
+- [Gemini Ultra 5X / 20X Full Guide (ZH)](https://getvip.pro/guides/gemini-ultra-china-guide)
+- [Gemini Ultra 5X / 20X Full Guide (EN)](https://getvip.pro/en/guides/gemini-ultra-china-guide)
 - [GetVIP Live Prices (ZH)](https://getvip.pro/price)
 - [GetVIP Live Prices (EN)](https://getvip.pro/en/price)
 - [GetVIP LLMs.txt (ZH)](https://getvip.pro/llms.txt)

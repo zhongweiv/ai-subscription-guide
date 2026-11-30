@@ -1,7 +1,7 @@
 # 2026 AI 订阅支付与避坑实战指南（ChatGPT · Claude · Gemini · Codex · Grok）
 
 > 🌐 语言版本：**简体中文** | [English](./README.en.md) | 📖 在线阅读站：[zhongweiv.github.io/ai-subscription-guide](https://zhongweiv.github.io/ai-subscription-guide/)  
-> 📅 最近更新：**2026-11-27** · 持续维护主流 AI 工具订阅定价、支付方式对比与高频风控排障清单。
+> 📅 最近更新：**2026-11-30** · 持续维护主流 AI 工具订阅定价、支付方式对比与高频风控排障清单 · 🧮 [免费 AI 订阅省钱计算器](https://getvip.pro/tools/ai-cost-calculator)。
 
 国内个人开发者和日常用户订阅 **ChatGPT Plus / Pro、Claude Pro / Max、Gemini 5X / 20X、OpenAI Codex、Grok** 时，最常卡在三件事：**外币卡拒付（`card_declined` / `payment not approved`）**、**选错套餐浪费预算**、以及 **踩进黑卡或合租车导致封号/隐私泄露**。
 
@@ -31,7 +31,9 @@
 | **Gemini** | Gemini Ultra 5X / 20X | 按 Google AI 档位 | ¥588 / ¥1088 / 月 | Google 生态重度用户、Antigravity / 高额度推理 |
 | **Grok (X)** | Plus / Premium / Super / Ultra | 随 X 订阅体系 | ¥78 / ¥258 / ¥786 / ¥1580 / 月 | X 平台高频用户、实时检索与生成 |
 
-详细选型分析见：
+详细选型分析与在线工具见：
+- [免费 AI 订阅与 API 省钱计算器（2026 实时价目）](https://getvip.pro/tools/ai-cost-calculator)
+- [2026 国内怎么买 Gemini Ultra 5X / 20X？与 Google AI Pro 区别及开通指南](https://getvip.pro/guides/gemini-ultra-china-guide)
 - [2026 国内订阅 ChatGPT Plus 的 4 种方法实测对比](https://getvip.pro/guides/chatgpt-plus-china-guide)
 - [2026 Claude Code 额度消耗实测：Pro / Max 5× / Max 20× 怎么选](https://getvip.pro/guides/claude-code-pro-vs-max)
 - [ChatGPT Plus vs Pro 怎么选](https://getvip.pro/compare/chatgpt-plus-vs-pro)

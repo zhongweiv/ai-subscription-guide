@@ -1,7 +1,7 @@
 # 2026 AI Subscription & Top-Up Guide (ChatGPT · Claude · Gemini · Codex · Grok)
 
 > 🌐 Languages: [简体中文](./README.md) | **English** | 📖 Live Site: [zhongweiv.github.io/ai-subscription-guide/en/](https://zhongweiv.github.io/ai-subscription-guide/en/)  
-> 📅 Last updated: **2026-11-27** · Practical comparison of AI subscription tiers, payment options without a US credit card, and troubleshooting checklists.
+> 📅 Last updated: **2026-11-30** · Practical comparison of AI subscription tiers, payment options without a US credit card, and troubleshooting checklists · 🧮 [Free AI Cost Calculator](https://getvip.pro/en/tools/ai-cost-calculator).
 
 Developers and international users subscribing to **ChatGPT Plus / Pro, Claude Pro / Max, Gemini 5X / 20X, OpenAI Codex, or Grok** frequently run into Stripe card declines (`card_declined` / `payment not approved`), unclear tier quotas, or risky grey-market sellers.
 
@@ -21,7 +21,9 @@ This open-source guide documents **2026 live plan pricing, 4 realistic payment m
 | **Gemini** | Gemini Ultra 5X / 20X | Google AI tiers | ¥588 (~$82) / ¥1088 (~$151) | Heavy Google AI & high-quota workflows |
 | **Grok (X)** | Plus / Premium / Super / Ultra | X bundle tiers | ¥78 / ¥258 / ¥786 / ¥1580 | X power users & Grok workflows |
 
-Deep-dive comparisons:
+Deep-dive comparisons & free tool:
+- [Free 2026 AI Subscription & API Cost Calculator](https://getvip.pro/en/tools/ai-cost-calculator)
+- [How to Buy Gemini Ultra 5X / 20X Without a US Card (2026)](https://getvip.pro/en/guides/gemini-ultra-china-guide)
 - [How to Buy ChatGPT Plus Without a US Credit Card (2026)](https://getvip.pro/en/guides/chatgpt-plus-china-guide)
 - [Claude Pro vs Max 5x vs Max 20x for Claude Code (2026)](https://getvip.pro/en/guides/claude-code-pro-vs-max)
 - [ChatGPT Plus vs Pro Comparison](https://getvip.pro/en/compare/chatgpt-plus-vs-pro)
