@@ -17,8 +17,8 @@ This open-source guide documents **2026 live plan pricing, 4 realistic payment m
 | --- | --- | --- | --- | --- |
 | **ChatGPT** | Go / Plus | Plus `$20/mo` | ¥48 (~$6.7) / ¥118 (~$16.4) | Everyday writing, research, light coding |
 | **ChatGPT Pro / Codex** | Pro 10× / 20× / 50× | `$100` / `$200` / `$500` tiers | ¥658 / ¥1088 / ¥3088 | Heavy Codex CLI, long agent runs |
-| **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` | ¥138 (~$19.2) / ¥768 / ¥1580 | Claude Code, long-context engineering |
-| **Gemini** | Gemini Ultra 5X / 20X | Google AI tiers | ¥588 (~$82) / ¥1088 (~$151) | Heavy Google AI & high-quota workflows |
+| **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` | ¥138 (~$19.2) / ¥758 / ¥1580 | Claude Code, long-context engineering |
+| **Gemini** | Gemini Ultra 5X / 20X | Google AI tiers | ¥428 (~$59) / ¥588 (~$82) | Heavy Google AI & high-quota workflows |
 | **Grok (X)** | Plus / Premium / Super / Ultra | X bundle tiers | ¥78 / ¥258 / ¥786 / ¥1580 | X power users & Grok workflows |
 
 Deep-dive comparisons & free tool:

@@ -27,8 +27,8 @@
 | --- | --- | --- | --- | --- |
 | **ChatGPT** | Go / Plus | Plus `$20/月` | ¥48 / ¥118 / 月 | 日常写作、资料整理、轻中度编程 |
 | **ChatGPT Pro / Codex** | Pro 10× / 20× / 50× | `$100` / `$200` / `$500` 档 | ¥658 / ¥1088 / ¥3088 / 月 | 高频 Codex CLI、长任务 Agent、多项目开发 |
-| **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` / 月 | ¥138 / ¥768 / ¥1580 / 月 | Claude Code 编程、长上下文文档分析 |
-| **Gemini** | Gemini Ultra 5X / 20X | 按 Google AI 档位 | ¥588 / ¥1088 / 月 | Google 生态重度用户、Antigravity / 高额度推理 |
+| **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` / 月 | ¥138 / ¥758 / ¥1580 / 月 | Claude Code 编程、长上下文文档分析 |
+| **Gemini** | Gemini Ultra 5X / 20X | 按 Google AI 档位 | ¥428 / ¥588 / 月 | Google 生态重度用户、Antigravity / 高额度推理 |
 | **Grok (X)** | Plus / Premium / Super / Ultra | 随 X 订阅体系 | ¥78 / ¥258 / ¥786 / ¥1580 / 月 | X 平台高频用户、实时检索与生成 |
 
 详细选型分析与在线工具见：
