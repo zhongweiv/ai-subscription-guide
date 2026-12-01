@@ -9,6 +9,7 @@
 - [2026 国内订阅 ChatGPT Plus 的 4 种方法实测对比](https://zhongweiv.github.io/ai-subscription-guide/articles/chatgpt-plus-4-methods.html)
 - [2026 Claude Code 额度消耗实测：Pro / Max 5× / Max 20× 怎么选](https://zhongweiv.github.io/ai-subscription-guide/articles/claude-code-quota.html)
 - [2026 AI 订阅高频报错与风控排障清单](https://zhongweiv.github.io/ai-subscription-guide/articles/payment-and-ban-troubleshooting.html)
+- [Google 短信验证失败怎么办？Gemini、Antigravity 和 Gmail 扫码实操](https://zhongweiv.github.io/ai-subscription-guide/articles/google-sms-verification.html)
 
 ## Open-Source Repository Docs
 - [GitHub Repository](https://github.com/zhongweiv/ai-subscription-guide)

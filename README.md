@@ -79,6 +79,7 @@
 | ChatGPT 回答明显变笨 / 无法上传文件或联网 | 出口 IP 风险分过高触发降级（Degradation） | [ChatGPT 降智排查指南（2026）](https://getvip.pro/guides/chatgpt-degradation) · [家宽 IP 检测说明](https://getvip.pro/guides/residential-ip) |
 | Codex CLI 提示达到上限 | 本地与云端共享 5 小时滚动额度，Fast 模式耗额约 2.5× | [Codex 额度规则与 `/status` 查看](https://getvip.pro/guides/codex-quota) |
 | Gemini 登录或 Antigravity 环境报错 | Google 账号地区策略或本地代理分流问题 | [Gemini Antigravity 环境配置教程](https://getvip.pro/guides/gemini-antigravity-setup) |
+| Google 账号登录弹出二维码或要求发短信 | 扫码未跳 YouTube、运营商屏蔽短号 `244444` 或网络环境触发主动发信 | [Google 短信验证失败排查实操](https://getvip.pro/guides/google-sms-verification) |
 
 ---
 

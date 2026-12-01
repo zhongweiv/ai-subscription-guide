@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google 短信验证失败怎么办？Gemini、Antigravity 和 Gmail 扫码实操（2026）</title>
+<meta name="description" content="登录 Gemini、Antigravity 或 Gmail 卡在 Google 二维码或短信验证？用 Google App 扫码跳 YouTube 确认、换支持 Google 服务的安卓机发短号短信及开源切换思路汇总。">
+<link rel="canonical" href="https://zhongweiv.github.io/ai-subscription-guide/articles/google-sms-verification.html">
+<meta property="og:title" content="Google 短信验证失败怎么办？Gemini、Antigravity 和 Gmail 扫码实操">
+<meta property="og:description" content="覆盖 Google App 扫码→YouTube 确认、短号 244444 发送失败排查与“试试其他方式”切换顺序。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zhongweiv.github.io/ai-subscription-guide/articles/google-sms-verification.html">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Google 短信验证失败怎么办？Gemini、Antigravity 和 Gmail 扫码实操（2026）","datePublished":"2026-12-01","dateModified":"2026-12-01","inLanguage":"zh-CN","author":{"@type":"Person","name":"zhongweiv"},"mainEntityOfPage":"https://zhongweiv.github.io/ai-subscription-guide/articles/google-sms-verification.html"}
+</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">AI Sub <span>Guide 2026</span></a>
+    <nav><a href="../">中文首页</a><a href="../en/">English</a><a href="https://github.com/zhongweiv/ai-subscription-guide">GitHub</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Google 短信验证失败怎么办？Gemini、Antigravity 和 Gmail 扫码实操</h1>
+  <p class="meta">更新于 2026-12-01 · 开源实测笔记 · <a href="../">返回目录</a></p>
+
+  <p class="lead"><strong>30 秒结论</strong>：登录 Gemini、Antigravity 或 Gmail 弹出验证二维码时，优先试 <strong>Google App 扫码 → 跳 YouTube 确认</strong>；如果扫完仍要求主动发短信且手机发不出去，换用支持 Google 服务的安卓机（如 Pixel/三星）配合能发境外短信的 SIM 卡或排查短号码权限。</p>
+
+  <h2>一、路径 A：用 Google App 扫码跳 YouTube 确认</h2>
+  <ul>
+    <li><strong>电脑端保留二维码页面</strong>：在 Antigravity 客户端或 Gemini / Gmail 登录页保持二维码不关闭。</li>
+    <li><strong>手机安装 Google 与 YouTube</strong>：打开名称为 <strong>Google</strong> 的官方 App，点搜索栏旁 Google Lens 相机图标扫码。</li>
+    <li><strong>在 YouTube 中确认本人登录</strong>：跳到 YouTube 后核对邮箱并点确认，看到“请回到另一部设备继续”即完成。</li>
+  </ul>
+
+  <h2>二、路径 B：主动发送短信与短号码（如 244444）排查</h2>
+  <ul>
+    <li><strong>先发一条普通短信自检</strong>：确认 SIM 卡信号及双卡默认卡槽选择无误。</li>
+    <li><strong>遇到红色感叹号或未送达</strong>：普通短信正常但验证短号失败时，联系运营商确认是否限制了向境外或特定短号码发信。</li>
+    <li><strong>换网络重开登录</strong>：部分用户在切换干净的香港/新加坡稳定出口网络后，验证页会从“主动发短信”转为“接收短信验证码”。</li>
+  </ul>
+
+  <h2>三、只有二维码时如何切其他方式？</h2>
+  <ol>
+    <li>优先点击二维码下方“试试其他方式”（接收短信 / 已登录设备点按“是” / 通行密钥）。</li>
+    <li>社区也可参考开源 Chrome 扩展 <a href="https://github.com/havenicec/google-qr-sms-helper">google-qr-sms-helper</a>（需先自查源码，实际受限于 Google 当次风控）。</li>
+    <li>所有方式都失效时，用常用设备打开 <a href="https://accounts.google.com/signin/recovery">Google 账号恢复页面</a>。</li>
+  </ol>
+
+  <div class="cta-row">
+    <a class="cta" href="https://getvip.pro/guides/google-sms-verification">查看完整三语 Google 短信验证指南</a>
+    <a class="cta secondary" href="https://getvip.pro/guides/gemini-antigravity-setup">Gemini &amp; Antigravity 环境配置 →</a>
+  </div>
+</main>
+<footer class="site"><div class="wrap"><p>AI Subscription Guide (2026) · MIT License · <a href="../">返回首页</a></p></div></footer>
+</body>
+</html>
