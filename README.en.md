@@ -1,7 +1,7 @@
 # 2026 AI Subscription & Top-Up Guide (ChatGPT · Claude · Gemini · Codex · Grok)
 
 > 🌐 Languages: [简体中文](./README.md) | **English** | 📖 Live Site: [zhongweiv.github.io/ai-subscription-guide/en/](https://zhongweiv.github.io/ai-subscription-guide/en/)  
-> 📅 Last updated: **2026-11-30** · Practical comparison of AI subscription tiers, payment options without a US credit card, and troubleshooting checklists · 🧮 [Free AI Cost Calculator](https://getvip.pro/en/tools/ai-cost-calculator).
+> 📅 Last updated: **2026-12-08** · Practical comparison of AI subscription tiers, payment options without a US credit card, and troubleshooting checklists · 🧮 [Free AI Cost Calculator](https://getvip.pro/en/tools/ai-cost-calculator).
 
 Developers and international users subscribing to **ChatGPT Plus / Pro, Claude Pro / Max, Gemini 5X / 20X, OpenAI Codex, or Grok** frequently run into Stripe card declines (`card_declined` / `payment not approved`), unclear tier quotas, or risky grey-market sellers.
 
@@ -18,8 +18,9 @@ This open-source guide documents **2026 live plan pricing, 4 realistic payment m
 | **ChatGPT** | Go / Plus | Plus `$20/mo` | ¥48 (~$6.7) / ¥118 (~$16.4) | Everyday writing, research, light coding |
 | **ChatGPT Pro / Codex** | Pro 10× / 20× / 50× | `$100` / `$200` / `$500` tiers | ¥658 / ¥1088 / ¥3088 | Heavy Codex CLI, long agent runs |
 | **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` | ¥138 (~$19.2) / ¥758 / ¥1580 | Claude Code, long-context engineering |
-| **Gemini** | Gemini Ultra 5X / 20X | Google AI tiers | ¥428 (~$59) / ¥588 (~$82) | Heavy Google AI & high-quota workflows |
+| **Gemini** | Gemini Ultra 5X / 20X | Google AI tiers | ¥658 (~$91) / ¥1,188 (~$165) | Heavy Google AI & high-quota workflows |
 | **Grok (X)** | Plus / Premium / Super / Ultra | X bundle tiers | ¥78 / ¥258 / ¥786 / ¥1580 | X power users & Grok workflows |
+| **Muse AI** | 1B / 31B Tokens (Ready Account) | — | ¥16.80 (~$2.3) / ¥68 (~$9.5) | High-value everyday multi-model offload |
 
 Deep-dive comparisons & free tool:
 - [Free 2026 AI Subscription & API Cost Calculator](https://getvip.pro/en/tools/ai-cost-calculator)

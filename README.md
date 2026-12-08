@@ -1,7 +1,7 @@
 # 2026 AI 订阅支付与避坑实战指南（ChatGPT · Claude · Gemini · Codex · Grok）
 
 > 🌐 语言版本：**简体中文** | [English](./README.en.md) | 📖 在线阅读站：[zhongweiv.github.io/ai-subscription-guide](https://zhongweiv.github.io/ai-subscription-guide/)  
-> 📅 最近更新：**2026-11-30** · 持续维护主流 AI 工具订阅定价、支付方式对比与高频风控排障清单 · 🧮 [免费 AI 订阅省钱计算器](https://getvip.pro/tools/ai-cost-calculator)。
+> 📅 最近更新：**2026-12-08** · 持续维护主流 AI 工具订阅定价、支付方式对比与高频风控排障清单 · 🧮 [免费 AI 订阅省钱计算器](https://getvip.pro/tools/ai-cost-calculator)。
 
 国内个人开发者和日常用户订阅 **ChatGPT Plus / Pro、Claude Pro / Max、Gemini 5X / 20X、OpenAI Codex、Grok** 时，最常卡在三件事：**外币卡拒付（`card_declined` / `payment not approved`）**、**选错套餐浪费预算**、以及 **踩进黑卡或合租车导致封号/隐私泄露**。
 
@@ -28,8 +28,9 @@
 | **ChatGPT** | Go / Plus | Plus `$20/月` | ¥48 / ¥118 / 月 | 日常写作、资料整理、轻中度编程 |
 | **ChatGPT Pro / Codex** | Pro 10× / 20× / 50× | `$100` / `$200` / `$500` 档 | ¥658 / ¥1088 / ¥3088 / 月 | 高频 Codex CLI、长任务 Agent、多项目开发 |
 | **Claude** | Pro / Max 5× / Max 20× | `$20` / `$100` / `$200` / 月 | ¥138 / ¥758 / ¥1580 / 月 | Claude Code 编程、长上下文文档分析 |
-| **Gemini** | Gemini Ultra 5X / 20X | 按 Google AI 档位 | ¥428 / ¥588 / 月 | Google 生态重度用户、Antigravity / 高额度推理 |
+| **Gemini** | Gemini Ultra 5X / 20X | 按 Google AI 档位 | ¥658 / ¥1,188 / 月 | Google 生态重度用户、Antigravity / 高额度推理 |
 | **Grok (X)** | Plus / Premium / Super / Ultra | 随 X 订阅体系 | ¥78 / ¥258 / ¥786 / ¥1580 / 月 | X 平台高频用户、实时检索与生成 |
+| **Muse AI** | 10 亿 / 310 亿 Tokens 成品号 | — | ¥16.80 / ¥68（单账号配额） | 高性价比大模型轻中度分流聚合 |
 
 详细选型分析与在线工具见：
 - [免费 AI 订阅与 API 省钱计算器（2026 实时价目）](https://getvip.pro/tools/ai-cost-calculator)
